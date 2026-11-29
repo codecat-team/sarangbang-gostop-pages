@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="iWUGfbRyssacp0d7fHuXBZbioj-Z31mm9ghzQhQiy78" />
 <title>코드캣(codecat) — 쓸모 있는 앱을 만듭니다</title>
-<meta name="description" content="코드캣(codecat)은 누구나 쉽게 쓰는 앱과 도구를 만드는 작은 팀이에요. 오일장축제, 열려라 숲.">
+<meta name="description" content="코드캣(codecat)은 누구나 쉽게 쓰는 앱과 도구를 만드는 작은 팀이에요. AI 에이전트 구축도 해요. 오일장축제, 열려라 숲.">
 <meta name="theme-color" content="#121F42">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://codecat.co.kr/">
@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="코드캣(codecat)">
 <meta property="og:title" content="코드캣(codecat) — 쓸모 있는 앱을 만듭니다">
-<meta property="og:description" content="누구나 쉽게 쓰는 앱과 도구를 만드는 작은 팀이에요.">
+<meta property="og:description" content="누구나 쉽게 쓰는 앱과 도구를 만드는 작은 팀이에요. AI 에이전트 구축도 해요.">
 <meta property="og:url" content="https://codecat.co.kr/">
 <meta property="og:image" content="https://codecat.co.kr/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -42,6 +42,14 @@ h1 span{color:var(--orange)}
 .row p{margin:2px 0 0;color:var(--sub);font-size:21px;text-wrap:balance}
 .stores{display:flex;gap:10px}
 .stores a{font-size:17px;padding:10px 20px;border:2px solid var(--orange);border-radius:999px;white-space:nowrap;background:rgba(219,145,102,.10)}
+.agents{margin-top:104px}
+.agents .alead{margin:0 0 36px;max-width:760px;font-size:26px;line-height:1.55;color:var(--sub);text-wrap:balance}
+.tasks{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.tasks div{padding:24px 0;border-top:1px solid var(--line)}
+.tasks b{display:block;font-size:28px;line-height:1.3}
+.tasks p{margin:4px 0 0;color:var(--sub);font-size:21px;text-wrap:balance}
+.agents .ask{margin:12px 0 28px;max-width:760px;font-size:21px;color:var(--sub);text-wrap:balance}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border:2px solid var(--orange);border-radius:999px;background:rgba(219,145,102,.10);font-size:19px;line-height:1.3;text-align:center}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:88px}
 dl{margin:0}dt{color:var(--sub);font-size:18px}dd{margin:0 0 14px;font-size:24px;font-weight:700}
 ul{margin:0;padding:0;list-style:none}
@@ -64,6 +72,7 @@ footer img{width:34px;height:34px;display:block}
   .row{grid-template-columns:64px 1fr;gap:20px}.row img{width:64px;height:64px;border-radius:16px}.stores{grid-column:2}
   .row b{font-size:30px}
   .info{gap:36px;margin-top:72px}
+  .agents{margin-top:84px}.agents .alead{font-size:23px}.tasks{column-gap:36px}.tasks b{font-size:26px}
 }
 @media (max-width:600px){
   body{font-size:19px}
@@ -78,6 +87,9 @@ footer img{width:34px;height:34px;display:block}
   .row{grid-template-columns:56px 1fr;gap:16px;padding:22px 0}.row img{width:56px;height:56px;border-radius:14px}
   .row b{font-size:26px}.row p{font-size:18px}
   .stores a{font-size:16px;padding:9px 16px}
+  .agents{margin-top:72px}.agents .alead{font-size:20px;margin-bottom:24px}
+  .tasks{grid-template-columns:1fr}.tasks div{padding:20px 0}.tasks b{font-size:23px}.tasks p{font-size:18px}
+  .agents .ask{font-size:18px}.cta{display:flex;width:100%;font-size:18px}
   .info{grid-template-columns:1fr;gap:40px;margin-top:64px}dd{font-size:21px}ul a{font-size:20px}
 }
 </style></head>
@@ -111,6 +123,18 @@ footer img{width:34px;height:34px;display:block}
       <div><b>열려라 숲</b><p>휴양림 예약이 열리는 시각을 알려 줘요.</p></div>
       <div class="stores"><a href="https://apps.apple.com/kr/app/id6830167601" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=kr.co.codecat.hyuyangrim" rel="noopener">Google Play</a></div>
     </div>
+  </section>
+  <section class="agents" aria-labelledby="agent">
+    <h2 class="label" id="agent">AI 에이전트 구축</h2>
+    <p class="alead">회사에서 되풀이되는 일을 대신 맡는 AI 에이전트를 만들어 드려요.</p>
+    <div class="tasks">
+      <div><b>고객 문의 답변</b><p>자주 들어오는 질문에는 먼저 답하고 사람이 봐야 하는 문의는 담당자에게 넘겨요.</p></div>
+      <div><b>예약·일정 처리</b><p>예약을 받고 일정을 맞추는 일을 맡아요.</p></div>
+      <div><b>문서·자료 정리</b><p>흩어져 있는 문서와 자료를 읽고 나눠서 표로 정리해요.</p></div>
+      <div><b>반복 사무</b><p>매번 같은 순서로 하는 사무 작업을 이어서 처리해요.</p></div>
+    </div>
+    <p class="ask">어떤 일을 맡기고 싶은지 편하게 적어 보내 주세요. 가능한 일인지부터 같이 살펴볼게요.</p>
+    <a class="cta" href="mailto:support@codecat.co.kr?subject=AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%20%EA%B5%AC%EC%B6%95%20%EB%AC%B8%EC%9D%98">AI 에이전트 구축 문의</a>
   </section>
   <div class="info">
     <section aria-labelledby="contact"><h2 class="label" id="contact">연락처</h2>
