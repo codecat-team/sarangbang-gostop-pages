@@ -1,0 +1,14 @@
+{
+ "app": "forests",
+ "date": "2026-12-07",
+ "at": "2026-12-07T01:53:01.022Z",
+ "status": "ok",
+ "sourceRows": 186,
+ "rows": 186,
+ "added": [],
+ "removed": [],
+ "changed": [],
+ "published": false,
+ "stopReason": null,
+ "warnings": []
+}
