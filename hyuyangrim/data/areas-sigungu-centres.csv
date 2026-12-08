@@ -1,0 +1,231 @@
+sido,sigungu,legal_code,lat,lon,basis,osm_ref,note
+강원특별자치도,강릉시,5115000000,37.75636,128.89883,label node,relation/2537817,강릉시; label node osm=node/415153024
+강원특별자치도,고성군,5182000000,38.3808,128.4678,label node,relation/2505635,고성군; label node osm=node/415151825
+강원특별자치도,동해시,5117000000,37.52476,129.11449,admin_centre node,relation/2537816,동해시
+강원특별자치도,삼척시,5123000000,37.44988,129.16518,admin_centre node,relation/2537818,삼척시
+강원특별자치도,속초시,5121000000,38.20696,128.59134,label node,relation/2517798,속초시; label node osm=node/415151931
+강원특별자치도,양구군,5180000000,38.11001,127.99008,admin_centre node,relation/2505637,양구군
+강원특별자치도,양양군,5183000000,38.07549,128.619,admin_centre node,relation/2517799,양양군
+강원특별자치도,영월군,5175000000,37.1837,128.46184,admin_centre node,relation/2537820,영월군
+강원특별자치도,원주시,5113000000,37.34197,127.91963,admin_centre node,relation/2529086,원주시
+강원특별자치도,인제군,5181000000,38.06973,128.17045,admin_centre node,relation/2505636,인제군
+강원특별자치도,정선군,5177000000,37.38046,128.66095,label node,relation/2529084,정선군; label node osm=node/358897037
+강원특별자치도,철원군,5178000000,38.1468,127.3133,label node,relation/2505634,철원군; label node osm=node/2800319514
+강원특별자치도,춘천시,5111000000,37.88106,127.72976,label node,relation/2517796,춘천시; label node osm=node/358015347
+강원특별자치도,태백시,5119000000,37.16379,128.98572,label node,relation/2537819,태백시; label node osm=node/6919770645
+강원특별자치도,평창군,5176000000,37.3705,128.3903,label node,relation/2529085,평창군; label node osm=node/415154466
+강원특별자치도,홍천군,5172000000,37.69722,127.88876,admin_centre node,relation/2526324,홍천군
+강원특별자치도,화천군,5179000000,38.10615,127.70821,admin_centre node,relation/2517797,화천군
+강원특별자치도,횡성군,5173000000,37.49174,127.98512,admin_centre node,relation/2529083,횡성군
+경기도,가평군,4182000000,37.8314,127.5098,label node,relation/2409164,가평군; label node osm=node/1912558046
+경기도,고양시,4128000000,37.65819,126.83195,label node,relation/2409166,고양시; label node osm=node/358015198
+경기도,과천시,4129000000,37.4289,126.98817,label node,relation/2409169,과천시; label node osm=node/1910974426
+경기도,광명시,4121000000,37.47855,126.86439,label node,relation/2409171,광명시; label node osm=node/1912558055
+경기도,광주시,4161000000,37.42908,127.25519,admin_centre node,relation/2409170,광주시
+경기도,구리시,4131000000,37.59359,127.12979,label node,relation/2409168,구리시; label node osm=node/415154093
+경기도,군포시,4141000000,37.36152,126.9349,label node,relation/2409167,군포시; label node osm=node/358015330
+경기도,김포시,4157000000,37.61557,126.71578,label node,relation/2409165,김포시; label node osm=node/4909017636
+경기도,남양주시,4136000000,37.63594,127.21651,label node,relation/2409175,남양주시; label node osm=node/415154165
+경기도,동두천시,4125000000,37.90357,127.06048,admin_centre node,relation/2409163,동두천시
+경기도,부천시,4119000000,37.50144,126.76601,label node,relation/2409162,부천시; label node osm=node/1912558038
+경기도,성남시,4113000000,37.42009,127.12661,admin_centre node,relation/2409180,성남시
+경기도,수원시,4111000000,37.26342,127.02876,admin_centre node,relation/2409182,수원시
+경기도,시흥시,4139000000,37.37989,126.80323,label node,relation/2409181,시흥시; label node osm=node/1912558057
+경기도,안산시,4127000000,37.32172,126.83086,label node,relation/2409159,안산시; label node osm=node/257372341
+경기도,안성시,4155000000,37.00777,127.27997,label node,relation/2409160,안성시; label node osm=node/358015396
+경기도,안양시,4117000000,37.39385,126.95706,label node,relation/2409161,안양시; label node osm=node/1912558035
+경기도,양주시,4163000000,37.78493,127.04578,label node,relation/2409185,양주시; label node osm=node/415152872
+경기도,양평군,4183000000,37.4918,127.48764,admin_centre node,relation/2409186,양평군
+경기도,여주시,4167000000,37.29829,127.63703,admin_centre node,relation/2409187,여주시
+경기도,연천군,4180000000,38.09643,127.07504,admin_centre node,relation/2409188,연천군
+경기도,오산시,4137000000,37.14986,127.07748,admin_centre node,relation/2409176,오산시
+경기도,용인시,4146000000,37.24057,127.17856,label node,relation/2409189,용인시; label node osm=node/415156460
+경기도,의왕시,4143000000,37.34491,126.96899,admin_centre node,relation/2409184,의왕시
+경기도,의정부시,4115000000,37.73808,127.0344,admin_centre node,relation/2409183,의정부시
+경기도,이천시,4150000000,37.28088,127.44291,admin_centre node,relation/2409174,이천시
+경기도,파주시,4148000000,37.75984,126.7802,admin_centre node,relation/2409177,파주시
+경기도,평택시,4122000000,36.99231,127.11266,admin_centre node,relation/2409179,평택시
+경기도,포천시,4165000000,37.89483,127.20073,label node,relation/2409178,포천시; label node osm=node/415152942
+경기도,하남시,4145000000,37.53925,127.21487,label node,relation/2409172,하남시; label node osm=node/415154181
+경기도,화성시,4159000000,37.19991,126.83063,admin_centre node,relation/2409173,화성시
+경상남도,거제시,4831000000,34.88047,128.62121,label node,relation/7831149,거제시; label node osm=node/358015380
+경상남도,거창군,4888000000,35.68729,127.91385,label node,relation/7828117,거창군; label node osm=node/5197756930
+경상남도,고성군,4882000000,34.97328,128.32223,label node,relation/7831031,고성군; label node osm=node/5299815013
+경상남도,김해시,4825000000,35.22791,128.88954,label node,relation/7224485,김해시; label node osm=node/358015263
+경상남도,남해군,4884000000,34.83769,127.89258,admin_centre node,relation/7584473,남해군
+경상남도,밀양시,4827000000,35.50384,128.7467,label node,relation/7224486,밀양시; label node osm=node/358015529
+경상남도,사천시,4824000000,35.00347,128.06456,label node,relation/7830933,사천시; label node osm=node/358015533
+경상남도,산청군,4886000000,35.41546,127.87366,label node,relation/7825606,산청군; label node osm=node/5299850160
+경상남도,양산시,4833000000,35.335,129.03706,label node,relation/7224487,양산시; label node osm=node/358015368
+경상남도,의령군,4872000000,35.322,128.26178,label node,relation/7825714,의령군; label node osm=node/5299757859
+경상남도,진주시,4817000000,35.18035,128.108,label node,relation/7820650,진주시; label node osm=node/358015281
+경상남도,창녕군,4874000000,35.54439,128.49219,label node,relation/7825897,창녕군; label node osm=node/5299811821
+경상남도,창원시,4812000000,35.22796,128.68186,label node,relation/7224484,창원시; label node osm=node/257370659
+경상남도,통영시,4822000000,34.85425,128.4332,label node,relation/7831215,통영시; label node osm=node/358015505
+경상남도,하동군,4885000000,35.06792,127.75526,label node,relation/7830999,하동군; label node osm=node/358897005
+경상남도,함안군,4873000000,35.27269,128.4065,label node,relation/7828253,함안군; label node osm=node/5299796499
+경상남도,함양군,4887000000,35.52041,127.7253,label node,relation/7833356,함양군; label node osm=node/5299947051
+경상남도,합천군,4889000000,35.56644,128.16583,label node,relation/7828150,합천군; label node osm=node/5299958624
+경상북도,경산시,4729000000,35.82512,128.74133,label node,relation/7741682,경산시; label node osm=node/358015360
+경상북도,경주시,4713000000,35.85567,129.22488,label node,relation/7740688,경주시; label node osm=node/257370656
+경상북도,고령군,4783000000,35.7258,128.2632,label node,relation/7817657,고령군; label node osm=node/415150849
+경상북도,구미시,4719000000,36.11955,128.34447,label node,relation/7816731,구미시; label node osm=node/358015287
+경상북도,김천시,4715000000,36.1398,128.11395,admin_centre node,relation/7715625,김천시
+경상북도,문경시,4728000000,36.58585,128.18706,label node,relation/7715631,문경시; label node osm=node/358015543
+경상북도,봉화군,4792000000,36.8925,128.7324,label node,relation/7817889,봉화군; label node osm=node/415156624
+경상북도,상주시,4725000000,36.41869,128.1592,label node,relation/7715629,상주시; label node osm=node/358015507
+경상북도,성주군,4784000000,35.91901,128.28349,label node,relation/7817880,성주군; label node osm=node/415148915
+경상북도,안동시,4717000000,36.56349,128.72608,label node,relation/7721487,안동시; label node osm=node/257370655
+경상북도,영덕군,4777000000,36.4149,129.3659,label node,relation/7029833,영덕군; label node osm=node/415160198
+경상북도,영양군,4776000000,36.6664,129.11275,label node,relation/7817332,영양군; label node osm=node/415158277
+경상북도,영주시,4721000000,36.81412,128.61881,label node,relation/7764032,영주시; label node osm=node/358015526
+경상북도,영천시,4723000000,35.98842,128.942,label node,relation/7741681,영천시; label node osm=node/415148619
+경상북도,예천군,4790000000,36.6463,128.4376,label node,relation/7741680,예천군; label node osm=node/2457800474
+경상북도,울릉군,4794000000,37.48453,130.90589,label node,relation/7715627,울릉군; label node osm=node/2852398665
+경상북도,울진군,4793000000,36.993,129.4006,label node,relation/7002834,울진군; label node osm=node/4663746606
+경상북도,의성군,4773000000,36.3524,128.697,label node,relation/7817014,의성군; label node osm=node/415160422
+경상북도,청도군,4782000000,35.6473,128.73485,label node,relation/7741683,청도군; label node osm=node/5285480022
+경상북도,청송군,4775000000,36.4358,129.0571,label node,relation/7817173,청송군; label node osm=node/415160288
+경상북도,칠곡군,4785000000,35.995,128.4017,label node,relation/7817883,칠곡군; label node osm=node/415162548
+경상북도,포항시,4711000000,36.01774,129.36068,label node,relation/7740687,포항시; label node osm=node/358015241
+대구광역시,군위군,2772000000,36.2425,128.5732,label node,relation/7816959,군위군; label node osm=node/415162336
+대구광역시,남구,2720000000,35.84573,128.59772,label node,relation/3972089,남구; label node osm=node/415148794
+대구광역시,달서구,2729000000,35.8297,128.53309,label node,relation/3970414,달서구; label node osm=node/415148680
+대구광역시,달성군,2771000000,35.7753,128.4312,label node,relation/3972253,달성군; label node osm=node/4502273482
+대구광역시,동구,2714000000,35.8865,128.6355,label node,relation/3891544,동구; label node osm=node/415148854
+대구광역시,북구,2723000000,35.8855,128.58289,label node,relation/3966426,북구; label node osm=node/4502273483
+대구광역시,서구,2717000000,35.8716,128.5591,label node,relation/3969938,서구; label node osm=node/415148724
+대구광역시,수성구,2726000000,35.8584,128.6305,label node,relation/3959027,수성구; label node osm=node/415148833
+대구광역시,중구,2711000000,35.86926,128.60595,label node,relation/3966394,중구; label node osm=node/415148756
+대전광역시,대덕구,3023000000,36.34656,127.41584,label node,relation/3888601,대덕구; label node osm=node/5012451572
+대전광역시,동구,3011000000,36.31201,127.45543,label node,relation/3889016,동구; label node osm=node/5011903467
+대전광역시,서구,3017000000,36.35518,127.38385,label node,relation/3890427,서구; label node osm=node/5011903465
+대전광역시,유성구,3020000000,36.36207,127.35641,label node,relation/3890428,유성구; label node osm=node/415161419
+대전광역시,중구,3014000000,36.32541,127.42117,label node,relation/3889109,중구; label node osm=node/415161397
+부산광역시,강서구,2644000000,35.212,128.9805,label node,relation/3972378,강서구; label node osm=node/415145135
+부산광역시,금정구,2641000000,35.2429,129.0926,label node,relation/4064527,금정구; label node osm=node/414979634
+부산광역시,기장군,2671000000,35.24478,129.22155,label node,relation/3972379,기장군; label node osm=node/4473495835
+부산광역시,남구,2629000000,35.1361,129.0844,label node,relation/4068408,남구; label node osm=node/415145033
+부산광역시,동구,2617000000,35.129,129.0455,label node,relation/3972401,동구; label node osm=node/415145016
+부산광역시,동래구,2626000000,35.2052,129.0837,label node,relation/4110492,동래구; label node osm=node/415145052
+부산광역시,부산진구,2623000000,35.16323,129.05295,label node,relation/4114426,부산진구; label node osm=node/415145021
+부산광역시,북구,2632000000,35.1969,128.9902,label node,relation/4061473,북구; label node osm=node/415145007
+부산광역시,사상구,2653000000,35.1521,128.9911,label node,relation/4010399,사상구; label node osm=node/415145189
+부산광역시,사하구,2638000000,35.1041,128.9751,label node,relation/4055199,사하구; label node osm=node/415145184
+부산광역시,서구,2614000000,35.0975,129.0241,label node,relation/4000722,서구; label node osm=node/415144995
+부산광역시,수영구,2650000000,35.1454,129.1127,label node,relation/4010740,수영구; label node osm=node/415145063
+부산광역시,연제구,2647000000,35.1765,129.0793,label node,relation/4112499,연제구; label node osm=node/415145047
+부산광역시,영도구,2620000000,35.0908,129.0678,label node,relation/3972384,영도구; label node osm=node/415144974
+부산광역시,중구,2611000000,35.1065,129.03258,label node,relation/3987205,중구; label node osm=node/415144954
+부산광역시,해운대구,2635000000,35.1629,129.1638,label node,relation/4062934,해운대구; label node osm=node/2591212619
+서울특별시,강남구,1168000000,37.5177,127.0473,label node,relation/2410520,강남구; label node osm=node/1912558042
+서울특별시,강동구,1174000000,37.53,127.1237,label node,relation/2419944,강동구; label node osm=node/415154068
+서울특별시,강북구,1130500000,37.63972,127.02569,admin_centre node,relation/2419943,강북구
+서울특별시,강서구,1150000000,37.55098,126.84957,admin_centre node,relation/2414775,강서구
+서울특별시,관악구,1162000000,37.4782,126.9518,label node,relation/2414778,관악구; label node osm=node/1908020019
+서울특별시,광진구,1121500000,37.53632,127.0878,admin_centre node,relation/2419945,광진구
+서울특별시,구로구,1153000000,37.4952,126.8877,label node,relation/2414777,구로구; label node osm=node/1968205550
+서울특별시,금천구,1154500000,37.4565,126.8954,label node,relation/2414776,금천구; label node osm=node/1968205548
+서울특별시,노원구,1135000000,37.65433,127.05637,admin_centre node,relation/2419950,노원구
+서울특별시,도봉구,1132000000,37.66877,127.04649,admin_centre node,relation/2419940,도봉구
+서울특별시,동대문구,1123000000,37.57441,127.03994,admin_centre node,relation/2419941,동대문구
+서울특별시,동작구,1159000000,37.5121,126.9395,label node,relation/2414774,동작구; label node osm=node/1918413460
+서울특별시,마포구,1144000000,37.56633,126.9017,admin_centre node,relation/2419949,마포구
+서울특별시,서대문구,1141000000,37.57918,126.9368,admin_centre node,relation/2419951,서대문구
+서울특별시,서초구,1165000000,37.48361,127.03277,admin_centre node,relation/2414779,서초구
+서울특별시,성동구,1120000000,37.5635,127.0365,label node,relation/2419953,성동구; label node osm=node/415154027
+서울특별시,성북구,1129000000,37.58939,127.01676,admin_centre node,relation/2419952,성북구
+서울특별시,송파구,1171000000,37.5145,127.1058,label node,relation/2419954,송파구; label node osm=node/415154061
+서울특별시,양천구,1147000000,37.5171,126.8663,label node,relation/2414780,양천구; label node osm=node/415153606
+서울특별시,영등포구,1156000000,37.5265,126.89601,admin_centre node,relation/2414781,영등포구
+서울특별시,용산구,1117000000,37.5323,126.99,label node,relation/2419955,용산구; label node osm=node/1968205562
+서울특별시,은평구,1138000000,37.60278,126.92918,admin_centre node,relation/2419942,은평구
+서울특별시,종로구,1111000000,37.58069,126.9828,label node,relation/2419946,종로구; label node osm=node/415153766
+서울특별시,중구,1114000000,37.56376,126.99757,admin_centre node,relation/2419947,중구
+서울특별시,중랑구,1126000000,37.6063,127.093,label node,relation/2419948,중랑구; label node osm=node/415154089
+세종특별자치시,세종시,3611000000,36.48,127.289,admin_centre node,relation/2349795,"2nd Overpass request; 세종 is one OSM relation (admin_level 4), legal code 3611000000 shared"
+울산광역시,남구,3114000000,35.49874,129.31673,bbox centre of boundary,relation/8127814,2nd Overpass request; matched by name inside 울산 area (no legal code tag in OSM)
+울산광역시,동구,3117000000,35.50467,129.41701,label node,relation/8127813,2nd Overpass request; matched by name inside 울산 area (no legal code tag in OSM); label node osm=node/6612437352
+울산광역시,북구,3120000000,35.5826,129.3604,label node,relation/8127817,2nd Overpass request; matched by name inside 울산 area (no legal code tag in OSM); label node osm=node/415150467
+울산광역시,울주군,3171000000,35.52224,129.24237,label node,relation/8127815,2nd Overpass request; matched by name inside 울산 area (no legal code tag in OSM); label node osm=node/5203460235
+울산광역시,중구,3111000000,35.56939,129.3328,label node,relation/8127816,2nd Overpass request; matched by name inside 울산 area (no legal code tag in OSM); label node osm=node/415150447
+인천광역시,강화군,2871000000,37.746,126.488,label node,relation/2505205,강화군; label node osm=node/415153247
+인천광역시,검단구,2829000000,37.59673,126.64751,bbox centre of boundary,relation/15864779,"2026 new district; OSM boundary since 2026-12 (Overpass 2026-12-03), no legal code tag, no label node"
+인천광역시,계양구,2824500000,37.53735,126.73791,label node,relation/2503128,계양구; label node osm=node/2378589326
+인천광역시,남동구,2820000000,37.44737,126.73142,admin_centre node,relation/2505208,남동구
+인천광역시,미추홀구,2817700000,37.4638,126.65046,admin_centre node,relation/2505207,미추홀구
+인천광역시,부평구,2823700000,37.50702,126.72201,label node,relation/2503127,부평구; label node osm=node/415154913
+인천광역시,서해구,2827500000,37.53352,126.62067,bbox centre of boundary,relation/19416425,"2026 new district; OSM boundary since 2026-12 (Overpass 2026-12-03), no legal code tag, no label node"
+인천광역시,연수구,2818500000,37.40978,126.67818,admin_centre node,relation/2505211,연수구
+인천광역시,영종구,2815500000,37.49414,126.53145,admin_centre node,relation/13349474,"2026 new district; admin_centre/label node osm=node/6021513816 (영종동 행정복지센터); the bbox centre would sit in the sea"
+인천광역시,옹진군,2872000000,37.53302,126.4289,label node,relation/2505209,옹진군; label node osm=node/1969457985
+인천광역시,제물포구,2812500000,37.46527,126.61421,bbox centre of boundary,relation/14550622,"2026 new district; OSM boundary since 2026-12 (Overpass 2026-12-03), no legal code tag, no label node"
+전남광주통합특별시,강진군,1278000000,34.64192,126.76696,label node,relation/7689295,2026 merged name; OSM relation still under old code (전남); label node osm=node/5424418655
+전남광주통합특별시,고흥군,1274000000,34.60441,127.27638,label node,relation/7689290,2026 merged name; OSM relation still under old code (전남); label node osm=node/415165410
+전남광주통합특별시,곡성군,1272000000,35.2819,127.29147,label node,relation/7680387,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896884
+전남광주통합특별시,광산구,1233000000,35.13964,126.79382,label node,relation/7348758,2026 merged name; OSM relation still under old code (광주); label node osm=node/415146173
+전남광주통합특별시,광양시,1219000000,34.94065,127.69595,label node,relation/7680385,2026 merged name; OSM relation still under old code (전남); label node osm=node/358015462
+전남광주통합특별시,구례군,1273000000,35.22033,127.47328,label node,relation/7680386,2026 merged name; OSM relation still under old code (전남); label node osm=node/415164385
+전남광주통합특별시,나주시,1217000000,35.01589,126.71083,label node,relation/7624183,2026 merged name; OSM relation still under old code (전남); label node osm=node/358015553
+전남광주통합특별시,남구,1227000000,35.13288,126.9025,admin_centre node,relation/7348741,2026 merged name; OSM relation still under old code (광주)
+전남광주통합특별시,담양군,1271000000,35.32088,126.98832,label node,relation/7680388,2026 merged name; OSM relation still under old code (전남); label node osm=node/415144694
+전남광주통합특별시,동구,1221000000,35.14613,126.92316,admin_centre node,relation/4162635,2026 merged name; OSM relation still under old code (광주)
+전남광주통합특별시,목포시,1211000000,34.79033,126.38475,label node,relation/7812645,2026 merged name; OSM relation still under old code (전남); label node osm=node/257370657
+전남광주통합특별시,무안군,1281000000,34.99058,126.48124,label node,relation/7624184,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896933
+전남광주통합특별시,보성군,1275000000,34.77114,127.0799,label node,relation/7689291,2026 merged name; OSM relation still under old code (전남); label node osm=node/4731921962
+전남광주통합특별시,북구,1230000000,35.1741,126.9122,label node,relation/7348583,2026 merged name; OSM relation still under old code (광주); label node osm=node/5751524194
+전남광주통합특별시,서구,1224000000,35.15214,126.89006,label node,relation/7348759,2026 merged name; OSM relation still under old code (광주); label node osm=node/5751524192
+전남광주통합특별시,순천시,1215000000,34.95055,127.4873,label node,relation/7680384,2026 merged name; OSM relation still under old code (전남); label node osm=node/358015319
+전남광주통합특별시,신안군,1287000000,34.83311,126.35225,label node,relation/5403755,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896937
+전남광주통합특별시,여수시,1213000000,34.75463,127.65986,label node,relation/7689289,2026 merged name; OSM relation still under old code (전남); label node osm=node/358015308
+전남광주통합특별시,영광군,1283000000,35.27693,126.51245,label node,relation/7624187,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896928
+전남광주통합특별시,영암군,1280000000,34.80005,126.69704,label node,relation/7684733,2026 merged name; OSM relation still under old code (전남); label node osm=node/415146014
+전남광주통합특별시,완도군,1285000000,34.31104,126.75539,label node,relation/7689292,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896942
+전남광주통합특별시,장성군,1284000000,35.30171,126.78441,label node,relation/7680389,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896939
+전남광주통합특별시,장흥군,1277000000,34.68118,126.907,label node,relation/7689294,2026 merged name; OSM relation still under old code (전남); label node osm=node/415165607
+전남광주통합특별시,진도군,1286000000,34.48263,126.26499,admin_centre node,relation/7689293,2026 merged name; OSM relation still under old code (전남)
+전남광주통합특별시,함평군,1282000000,35.06565,126.51664,label node,relation/7624185,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896926
+전남광주통합특별시,해남군,1279000000,34.55269,126.52431,label node,relation/7689296,2026 merged name; OSM relation still under old code (전남); label node osm=node/415165236
+전남광주통합특별시,화순군,1276000000,35.06431,126.98643,label node,relation/7684734,2026 merged name; OSM relation still under old code (전남); label node osm=node/358896922
+전북특별자치도,고창군,5279000000,35.43509,126.70201,label node,relation/7624186,고창군; label node osm=node/415144089
+전북특별자치도,군산시,5213000000,35.968,126.7369,label node,relation/7619922,군산시; label node osm=node/358015322
+전북특별자치도,김제시,5221000000,35.80382,126.88056,label node,relation/7619923,김제시; label node osm=node/358015517
+전북특별자치도,남원시,5219000000,35.41631,127.39037,label node,relation/7621810,남원시; label node osm=node/358015558
+전북특별자치도,무주군,5273000000,36.007,127.6609,label node,relation/7621811,무주군; label node osm=node/415149741
+전북특별자치도,부안군,5280000000,35.73168,126.73302,label node,relation/7619921,부안군; label node osm=node/415151436
+전북특별자치도,순창군,5277000000,35.3741,127.1374,label node,relation/7621809,순창군; label node osm=node/415144800
+전북특별자치도,완주군,5271000000,35.9039,127.1622,label node,relation/7621813,완주군; label node osm=node/415150318
+전북특별자치도,익산시,5214000000,35.94793,126.9578,label node,relation/7619924,익산시; label node osm=node/358015292
+전북특별자치도,임실군,5275000000,35.6174,127.2893,label node,relation/7621807,임실군; label node osm=node/414979427
+전북특별자치도,장수군,5274000000,35.647,127.5212,label node,relation/7812364,장수군; label node osm=node/415151273
+전북특별자치도,전주시,5211000000,35.8243,127.1481,admin_centre node,relation/7619919,전주시
+전북특별자치도,정읍시,5218000000,35.56977,126.85598,label node,relation/7621808,정읍시; label node osm=node/358015496
+전북특별자치도,진안군,5272000000,35.7915,127.4252,label node,relation/7621812,진안군; label node osm=node/415149863
+제주특별자치도,서귀포시,5013000000,33.25285,126.56103,label node,relation/5524156,서귀포시; label node osm=node/5424418659
+제주특별자치도,제주시,5011000000,33.49983,126.53139,label node,relation/5523589,제주시; label node osm=node/358015303
+충청남도,계룡시,4425000000,36.27552,127.24727,label node,relation/7580846,계룡시; label node osm=node/415161986
+충청남도,공주시,4415000000,36.47257,127.09124,label node,relation/7578884,공주시; label node osm=node/415161922
+충청남도,금산군,4471000000,36.10889,127.48807,admin_centre node,relation/2538512,금산군
+충청남도,논산시,4423000000,36.18682,127.09875,label node,relation/7580853,논산시; label node osm=node/358015455
+충청남도,당진시,4427000000,36.89041,126.64618,label node,relation/2546884,당진시; label node osm=node/3428290497
+충청남도,보령시,4418000000,36.33401,126.61316,label node,relation/7618926,보령시; label node osm=node/358015515
+충청남도,부여군,4476000000,36.27537,126.91011,label node,relation/7578882,부여군; label node osm=node/358896798
+충청남도,서산시,4421000000,36.7845,126.45032,label node,relation/7502370,서산시; label node osm=node/358015429
+충청남도,서천군,4477000000,36.08007,126.69161,label node,relation/7619551,서천군; label node osm=node/5141384217
+충청남도,아산시,4420000000,36.78995,127.00268,label node,relation/2546883,아산시; label node osm=node/415157893
+충청남도,예산군,4481000000,36.6809,126.84487,label node,relation/7578859,예산군; label node osm=node/4691930349
+충청남도,천안시,4413000000,36.81503,127.11407,label node,relation/2474718,천안시; label node osm=node/415158162
+충청남도,청양군,4479000000,36.45914,126.80213,label node,relation/7619553,청양군; label node osm=node/415161680
+충청남도,태안군,4482500000,36.74542,126.29836,label node,relation/7618927,태안군; label node osm=node/358896842
+충청남도,홍성군,4480000000,36.60105,126.66117,label node,relation/7619555,홍성군; label node osm=node/415159345
+충청북도,괴산군,4376000000,36.81535,127.78665,admin_centre node,relation/2539138,괴산군
+충청북도,단양군,4380000000,36.9848,128.3659,label node,relation/2538332,단양군; label node osm=node/415156829
+충청북도,보은군,4372000000,36.48901,127.72924,label node,relation/2541037,보은군; label node osm=node/415161112
+충청북도,영동군,4374000000,36.17502,127.78334,admin_centre node,relation/2541040,영동군
+충청북도,옥천군,4373000000,36.30651,127.57148,admin_centre node,relation/2541039,옥천군
+충청북도,음성군,4377000000,36.9402,127.69049,admin_centre node,relation/2538333,음성군
+충청북도,제천시,4315000000,37.13266,128.19122,admin_centre node,relation/2538334,제천시
+충청북도,증평군,4374500000,36.78533,127.58151,admin_centre node,relation/2539139,증평군
+충청북도,진천군,4375000000,36.85543,127.43577,admin_centre node,relation/2538513,진천군
+충청북도,청주시,4311000000,36.64246,127.48904,admin_centre node,relation/2541043,청주시
+충청북도,충주시,4313000000,36.99102,127.92603,admin_centre node,relation/2538331,충주시
