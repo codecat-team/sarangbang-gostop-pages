@@ -1,0 +1,16 @@
+{
+ "app": "markets",
+ "date": "2026-12-11",
+ "at": "2026-12-11T10:16:43.358Z",
+ "status": "ok",
+ "sourceRows": 1403,
+ "rows": 412,
+ "added": [],
+ "removed": [],
+ "changed": [],
+ "published": false,
+ "stopReason": null,
+ "warnings": [
+  "2 markets not in the app's table yet (region names not aligned): 함창시장 (경상북도 상주시), 함열시장 (전북특별자치도 익산시)"
+ ]
+}
