@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Refresh each app's page icon from its live App Store artwork.
+"""Refresh each app's page icon from the app's own icon file (scripts/icons/<App Store id>.png), by hand.
 
   python3 scripts/refresh-icons.py            # download + write PNGs when the store art changed
   python3 scripts/refresh-icons.py --check    # compare repo files with the store art; exit 1 on drift
   python3 scripts/refresh-icons.py --live URL # compare the LIVE site (e.g. https://codecat.co.kr) with the store art
 
-Needs Pillow (pip install pillow). Source of truth: iTunes lookup API, artworkUrl512.
+Needs Pillow (pip install pillow). No daily run and no store read since 12-24.
 To add an app: add one line to APPS.
 """
 import io, json, sys, urllib.request
@@ -30,11 +30,11 @@ def get(url):
 
 
 def store_icon(app_id):
-    res = json.loads(get(f"https://itunes.apple.com/lookup?id={app_id}&country=kr"))["results"]
-    if not res:
-        raise SystemExit(f"no store result for id{app_id}")
-    img = Image.open(io.BytesIO(get(res[0]["artworkUrl512"]))).convert("RGB")
-    return res[0]["trackName"], img.resize((SIZE, SIZE), Image.LANCZOS)
+    """COO 12-24: no script reads Apple's store. Put the app's own icon (1024 px, from its repo) at scripts/icons/<App Store id>.png when it changes."""
+    f = ROOT / "scripts" / "icons" / f"{app_id}.png"
+    if not f.exists():
+        raise SystemExit(f"Apple store: look by eye; then put the app's icon at {f.relative_to(ROOT)}")
+    return app_id, Image.open(f).convert("RGB").resize((SIZE, SIZE), Image.LANCZOS)
 
 
 def png_bytes(img):
