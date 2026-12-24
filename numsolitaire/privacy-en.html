@@ -36,16 +36,17 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 <ul>
 <li>There is no sign-up and no login. We never ask for your name, phone number or email.</li>
 <li>We run no server that receives your information. Your records and settings stay on your device and in your own iCloud or Google backup.</li>
-<li>One ad card, marked "Ad", appears on the result page after a level. No ads appear while you play. A rewarded ad plays only when your free hints are used and you tap "Watch ad, get hints".</li>
-<li>You can pay once to remove ads for good. There is no subscription. Without paying, you can still play every level and use every feature.</li>
+<li>A banner ad stands below the board, and one ad card, marked "Ad", appears on the result page after a level. No ad ever covers the screen or interrupts your game. A rewarded video ad plays only when you tap for one.</li>
+<li>You can buy ad removal (one payment), packs of coins and tools (one payment each time) and VIP (a subscription that renews every week or every month). Without paying, you can still play every level.</li>
 </ul>
 <h2>2. What is kept on your device</h2>
 <div class="tw"><table>
 <tr><th>What</th><th>Why</th></tr>
-<tr><td>The level in progress (cards, your moves, hints left)</td><td>To show it again when you come back</td></tr>
+<tr><td>The level in progress (cards, your moves, moves left)</td><td>To show it again when you come back</td></tr>
 <tr><td>Records (levels won and best results, the Daily Challenge calendar, sums collected, furniture built in the workshop, badges, weekly goals, recent tries)</td><td>To show your stats, calendar and workshop, and to set how hard the next level is</td></tr>
 <tr><td>Settings (sounds, music, vibration, which side the deck is on, effects, table color, language, reminder)</td><td>To show the game the way you chose</td></tr>
-<tr><td>Whether ads are removed</td><td>To show no ads to people who paid</td></tr>
+<tr><td>Coins, hearts and tools, the record of what came in and went out, a random number that tells apart the devices that wrote it, and how many rewarded ads you watched today</td><td>To show what you have, and to lose or count nothing twice when a backup comes back</td></tr>
+<tr><td>Whether ad removal or VIP is on, and order marks of packs already received</td><td>To give you what you bought, once</td></tr>
 </table></div>
 <p>This sits in the storage your phone sets aside for the app. It is not sent to us.</p>
 <h2>3. Keeping your records when you reinstall or change phones</h2>
@@ -55,18 +56,19 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 </ul>
 <h2>4. Ads</h2>
 <ul>
-<li>One ad card is shown on the result page: for levels from level 6 on, and after every Daily Challenge and Face Up deal. There is none in Practice. When there is no ad to show, the place stays empty; in Korean, a card for another codecat app stands there, which opens that app's store page and sends us nothing. In Korean the same card is also on the About page.</li>
-<li>A rewarded ad is loaded only when your free hints are used and you tap "Watch ad, get hints".</li>
+<li>A banner ad is shown below the board: from level 3 on, and in every Daily Challenge and Face Up deal. There is none when the phone is held sideways.</li>
+<li>One ad card is shown on the result page: for levels from level 6 on, and after every Daily Challenge and Face Up deal. Practice has neither banner nor card. When there is no ad to show, the place stays empty; in Korean, a card for another codecat app stands there, which opens that app's store page and sends us nothing. In Korean the same card is also on the About page.</li>
+<li>A rewarded video ad is shown only when you tap an ad button to get a tool, moves, a heart or coins, at most 3 times a day for each, or to turn one more "Card of the day", once a day.</li>
 <li>The ad SDK (Google AdMob) may automatically receive your device's advertising identifier (Android advertising ID and app set ID; on iPhone only if you allow it), IP address (from which a rough location can be estimated), ad views and taps, and performance data about the app and the SDK. It uses them to provide ads, measure them and prevent fraud. On Android 13 and later, Google's Privacy Sandbox (ad measurement, interest topics) may also be used. Google handles this information under its own policy, and it is encrypted on the way.</li>
-<li>After you win your third level, on iPhone you are asked whether the advertising identifier may be used (after a reinstall, when the app opens). If you say no, the game is exactly the same. Where the law requires consent, Google's consent screen may appear, and you can change your answer at any time in settings under Privacy choices.</li>
+<li>After you win your second level, on iPhone you are asked whether the advertising identifier may be used (after a reinstall, when the app opens; if you tapped an ad button before that, or ad removal or VIP is on, before the first ad you tap). If you say no, the game is exactly the same. Where the law requires consent, Google's consent screen may appear, and you can change your answer at any time in settings under Privacy choices.</li>
 <li>You can delete or reset the Android advertising ID in your phone's settings.</li>
-<li>If you paid to remove ads, the ad SDK is not started.</li>
+<li>While ad removal or VIP is on, there is no banner and no ad card, and the ad SDK is not started with the app. It starts only if you tap a rewarded ad yourself.</li>
 </ul>
 <h2>5. Purchases</h2>
 <ul>
-<li>Removing ads is a one-time purchase: pay once and every ad in this app is gone for good. It is not a subscription, so nothing is charged again.</li>
+<li>Ad removal and packs of coins and tools are one-time purchases. VIP is a subscription: it renews every week or every month until you cancel it on your store's subscriptions page.</li>
 <li>Payments are handled by the Apple App Store (iPhone) or Google Play (Android). We never receive card numbers or other payment details, and we run no payment server.</li>
-<li>When it starts, and now and then while it is open, the app asks the store on your device only whether you have bought ad removal. If the purchase is refunded, ads come back.</li>
+<li>When it starts, and now and then while it is open, the app asks the store on your device only whether ad removal or VIP is on and whether a pack you bought has not arrived yet. If a purchase is refunded or VIP ends, ads come back.</li>
 <li>In the stores' seller pages we can see order records (order number, product, amount, time). We use them only to answer refund requests and to keep the records the law requires. Refunds follow the policy of the store where you paid.</li>
 </ul>
 <h2>6. Evening reminder</h2>
@@ -111,7 +113,7 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 <h2>12. Safety, and the permissions the app uses</h2>
 <ul>
 <li>We run no server that receives your information, so none of it builds up on our side.</li>
-<li>Android permissions: internet (to load ads and check purchases), network state (the ad SDK checks the connection), vibration (when you place a card), notifications and running after restart (only for the evening reminder you turn on), Google Play billing (removing ads and restoring purchases), advertising ID and ad measurement and topics (ad SDK). Wake lock and foreground service are only declared by libraries we use; the app does not use them.</li>
+<li>Android permissions: internet (to load ads and check purchases), network state (the ad SDK checks the connection), vibration (when you place a card), notifications and running after restart (only for the evening reminder you turn on), Google Play billing (buying and restoring purchases), advertising ID and ad measurement and topics (ad SDK). Wake lock and foreground service are only declared by libraries we use; the app does not use them.</li>
 <li>When you send the picture of your workshop, your phone's own share screen opens and you choose where it goes. If you choose Save Image on iPhone, you are asked whether the picture may be added to Photos. The app never reads your photos.</li>
 <li>The app does not ask for your location, contacts, microphone or camera.</li>
 </ul>
@@ -134,7 +136,7 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 </ul>
 <h2>17. Changes</h2>
 <p>If this policy changes, we post the change and the date it takes effect on this page. We wrote this policy in Korean first. If the versions differ, we will apply the one that protects you more, and the law of the country where you live still protects you.</p>
-<p>Effective: 2026-12-24</p>
+<p>Effective: 2026-12-25</p>
 <footer>© codecat</footer>
 </main>
 </body>
