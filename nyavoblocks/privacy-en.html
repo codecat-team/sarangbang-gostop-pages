@@ -36,8 +36,8 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 <ul>
 <li>There is no sign-up and no login. We never ask for your name, phone number or email.</li>
 <li>We run no server that receives your information. Your records and settings stay on your device and in your own iCloud or Google backup.</li>
-<li>One ad card, marked "Ad", appears on the screen after a game ends. No ad appears by itself while you play. A rewarded ad plays only when you tap a button that says "Watch Ad", such as "Watch Ad to Revive".</li>
-<li>You can subscribe to remove ads. Without paying, every mode and level of the game is the same.</li>
+<li>A banner ad is shown at the foot of every screen except Home and the Daily Mission calendar, and one ad card, marked "Ad", on the screen after a game ends. No ad ever covers the screen by itself. A rewarded ad plays only when you tap a button that says "Watch Ad", such as "Watch Ad to Revive".</li>
+<li>We sell a subscription that removes ads, and coin packs. Without paying, every mode and level of the game is the same.</li>
 </ul>
 <h2>2. What is kept on your device</h2>
 <div class="tw"><table>
@@ -45,17 +45,19 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 <tr><td>The game in progress (blocks, score)</td><td>To show it again when you come back</td></tr>
 <tr><td>Records (best score, games played, lines and combos), level progress, goals, weekly records, daily puzzle results</td><td>To show your stats and next goals</td></tr>
 <tr><td>Settings (effects, vibration, sound, language, color-blind marks and so on)</td><td>To show the game the way you chose</td></tr>
+<tr><td>Coins (earned and bought), the block looks you own, the numbers of coin purchases</td><td>To lose none of them and never add a purchase twice</td></tr>
 <tr><td>Whether ads are removed</td><td>To show no ads to people who paid</td></tr>
 <tr><td>Whether the ad notice was shown</td><td>To show it only once</td></tr>
 </table></div>
 <p>This sits in the storage your phone sets aside for the app. It is not sent to us.</p>
 <h2>3. Keeping your records when you reinstall or change phones</h2>
 <ul>
-<li>iPhone: records, level progress, goals, weekly records and daily puzzle results are copied to your own iCloud (Apple's key-value storage). They come back when you reinstall, or on another device with the same Apple account. The game in progress, settings and ad information are not copied. The copy is inside your Apple account, follows Apple's policy, and we cannot see it.</li>
+<li>iPhone: records, level progress, goals, weekly records, daily puzzle results, coins and block looks are copied to your own iCloud (Apple's key-value storage). They come back when you reinstall, or on another device with the same Apple account. The game in progress, settings and ad information are not copied. The copy is inside your Apple account, follows Apple's policy, and we cannot see it.</li>
 <li>Android: if Google backup is on, the app's saved game goes into your own Google account backup and comes back when you reinstall or move to a new phone. The backup follows Google's policy, and we cannot see it.</li>
 </ul>
 <h2>4. Ads</h2>
 <ul>
+<li>A banner ad is shown at the foot of every screen except Home and the Daily Mission calendar.</li>
 <li>One ad card is shown after a game ends. When there is no ad to show, the place stays empty; when the app is in Korean it may show a card for another codecat app, which opens its store page and sends us nothing.</li>
 <li>A rewarded ad is loaded only when you tap a button that says "Watch Ad".</li>
 <li>The ad SDK (Google AdMob) may automatically receive your device's advertising identifier (Android advertising ID and app set ID; on iPhone only if you allow it), IP address (from which a rough location can be estimated), ad views and taps, and performance data about the app and the SDK. It uses them to provide ads, measure them and prevent fraud. On Android 13 and later, Google's Privacy Sandbox (ad measurement, interest topics) may also be used. Google handles this information under its own policy, and it is encrypted on the way.</li>
@@ -66,12 +68,13 @@ footer { margin-top:48px; color:var(--muted); font-size:.889rem; }
 <h2>5. Purchases</h2>
 <ul>
 <li>Ad removal is a subscription: while it runs, every ad in this app is gone. It renews every month or every year until you cancel.</li>
+<li>A coin pack is paid once each time you buy it, and the coins are kept on your device. Unused coins never expire.</li>
 <li>Payments are handled by the Apple App Store (iPhone) or Google Play (Android). We never receive card numbers or other payment details, and we run no payment server.</li>
-<li>When it starts, and now and then while it is open, the app asks the store on your device only whether you have the ad removal subscription. When it ends or is refunded, ads come back.</li>
+<li>When it starts, and now and then while it is open, the app asks the store on your device only whether you have the ad removal subscription and whether a coin purchase is still to be delivered. When it ends or is refunded, ads come back.</li>
 <li>In the stores' seller pages we can see order records (order number, product, amount, time). We use them only to answer refund requests and to keep the records the law requires. Refunds follow the policy of the store where you paid.</li>
 </ul>
 <h2>6. How blocks are chosen</h2>
-<p>Classic, Zen and Levels have block help. Early in a game, blocks that can clear a line come often, and the help slowly fades as the game goes on. For the first 30 or so blocks of a Classic game, you mostly get blocks with plenty of places to go; this eases off after block 20. In Classic it grows a little when your score nears your own best, and is a little stronger in the first two weeks after you install. In your first three Classic games after installing, blocks that can clear a line come much more often. In all three modes, when three new blocks appear, there is always an order and a place in which all three fit. This help looks only at the game in progress, your score, your best score and the days since you installed, all kept on this device, and the rules are the same for everyone. None of it leaves your device. Whether you watched an ad, paid, or who you are never affects the blocks. The one exception is continuing after a rewarded ad: the three fullest lines are cleared and you get three new blocks that fit. In Levels the help does not look at your best score or the days since you installed, so the blocks are the same for everyone. The Daily Challenge and the Weekly Board have no such help.</p>
+<p>Classic, Zen and Levels have block help. Early in a game, blocks that can clear a line come often, and the help slowly fades as the game goes on. For the first 30 or so blocks of a Classic game, you mostly get blocks with plenty of places to go; this eases off after block 20. In Classic it grows a little when your score nears your own best, and is a little stronger in the first two weeks after you install. In your first three Classic games after installing, blocks that can clear a line come much more often. In all three modes, when three new blocks appear, there is always an order and a place in which all three fit. This help looks only at the game in progress, your score, your best score and the days since you installed, all kept on this device, and the rules are the same for everyone. None of it leaves your device. Whether you watched an ad, paid, or who you are never affects the blocks. The one exception is a revive. In a score game it clears the three fullest lines and gives you three new blocks that fit, and it is the same whether you watched an ad, used coins or have the subscription. In a level it takes you back a few blocks. The five-minute game has the same help as Classic and looks at your best score in the five-minute game. In Levels the help does not look at your best score or the days since you installed, so the blocks are the same for everyone. The Daily Challenge and the Weekly Board have no such help.</p>
 <h2>7. Why we use personal information</h2>
 <p>We do not store your personal information on any server of ours. Order records seen in the stores' seller pages are used only for refund requests and the record keeping the law requires. The information in section 2 is used only on your device, to continue your game.</p>
 <h2>8. How long it is kept</h2>
